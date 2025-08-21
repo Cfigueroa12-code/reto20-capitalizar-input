@@ -1,5 +1,5 @@
 import unittest
-from test_capitalizar import capitalizar_titulo
+from capitalizar import capitalizar_titulo
 
 class TestCapitalizarTitulo(unittest.TestCase):
     def test_capitalizar_simple(self):
